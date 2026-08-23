@@ -1,0 +1,827 @@
+/* =========================================================
+   AARI MAGIC
+   CATEGORY PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.category-hero {
+  text-align: center;
+
+  padding-top: 65px;
+  padding-bottom: 55px;
+}
+
+
+/* =========================================================
+   BACK LINK
+   ========================================================= */
+
+.back-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 18px;
+
+  color: #5b173d;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.back-link:hover {
+  color: #b44c70;
+
+  transform: translateX(-4px);
+}
+
+
+/* =========================================================
+   EYEBROW
+   ========================================================= */
+
+.category-hero .eyebrow {
+  margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   CATEGORY TITLE
+   ========================================================= */
+
+.category-hero h1 {
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  font-family:
+    "Cormorant Garamond",
+    serif;
+
+  font-size:
+    clamp(55px, 6.5vw, 100px);
+
+  line-height: 0.9;
+
+  letter-spacing: -0.035em;
+
+  color: #42132f;
+}
+
+
+.category-hero h1 em {
+  font-style: italic;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.category-intro {
+  max-width: 720px;
+
+  margin: 25px auto 0;
+
+  font-size: 17px;
+
+  line-height: 1.7;
+
+  color: #765f6d;
+}
+
+
+/* =========================================================
+   PRODUCT SECTION
+   ========================================================= */
+
+.product-section {
+  padding-top: 5px;
+
+  padding-bottom: 90px;
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+   ========================================================= */
+
+/*
+   DESKTOP / LAPTOP
+
+   4 PRODUCTS IN ONE ROW
+*/
+
+.product-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 22px;
+
+  width: 100%;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+   ========================================================= */
+
+.product-card {
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+
+  background: #fffaf6;
+
+  border:
+    1px solid rgba(74, 28, 55, 0.10);
+
+  box-shadow:
+    0 8px 28px rgba(70, 30, 55, 0.055);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.product-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 18px 42px rgba(70, 30, 55, 0.12);
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE
+   ========================================================= */
+
+/*
+   VERY IMPORTANT:
+
+   Every image gets the SAME height.
+
+   This prevents portrait images from becoming huge.
+*/
+
+.product-image {
+  width: 100%;
+
+  height: 280px;
+
+  overflow: hidden;
+
+  background: #eadbd4;
+}
+
+
+/* =========================================================
+   IMAGE
+   ========================================================= */
+
+.product-image img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  transition:
+    transform 0.55s ease;
+}
+
+
+/* =========================================================
+   IMAGE HOVER
+   ========================================================= */
+
+.product-card:hover .product-image img {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   PRODUCT INFORMATION
+   ========================================================= */
+
+.product-info {
+  display: flex;
+
+  flex-direction: column;
+
+  flex: 1;
+
+  padding:
+    22px
+    21px
+    24px;
+}
+
+
+/* =========================================================
+   PRODUCT NUMBER
+   ========================================================= */
+
+.product-number {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #b87925;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.18em;
+}
+
+
+/* =========================================================
+   PRODUCT TITLE
+   ========================================================= */
+
+.product-info h2 {
+  margin: 0 0 10px;
+
+  font-family:
+    "Cormorant Garamond",
+    serif;
+
+  font-size:
+    clamp(28px, 2.3vw, 38px);
+
+  line-height: 0.98;
+
+  letter-spacing: -0.02em;
+
+  color: #42132f;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.product-info p {
+  margin: 0 0 22px;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  color: #765f6d;
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+.product-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  width: 100%;
+
+  min-height: 48px;
+
+  margin-top: auto;
+
+  padding:
+    10px
+    14px
+    10px
+    18px;
+
+  border-radius: 999px;
+
+  background: transparent;
+
+  border:
+    1px solid #d9bdc8;
+
+  color: #641b43;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* =========================================================
+   BUTTON ARROW
+   ========================================================= */
+
+.product-button span {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 27px;
+
+  height: 27px;
+
+  border-radius: 50%;
+
+  font-size: 17px;
+
+  transition:
+    transform 0.25s ease;
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+   ========================================================= */
+
+.product-button:hover {
+  background: #641b43;
+
+  border-color: #641b43;
+
+  color: white;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 22px rgba(100, 27, 67, 0.20);
+}
+
+
+.product-button:hover span {
+  transform: translateX(4px);
+}
+
+
+/* =========================================================
+   CATEGORY CTA
+   ========================================================= */
+
+.category-cta {
+  margin-bottom: 90px;
+}
+
+
+.category-cta > div {
+  position: relative;
+
+  overflow: hidden;
+
+  padding:
+    70px
+    45px;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(255,255,255,0.65),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(255,255,255,0.45),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #ead5cd,
+      #f5e8e2
+    );
+
+  border:
+    1px solid rgba(100,27,67,0.08);
+}
+
+
+/* =========================================================
+   CTA DECORATION
+   ========================================================= */
+
+.category-cta > div::before {
+  content: "✦";
+
+  position: absolute;
+
+  top: 25px;
+
+  left: 35px;
+
+  font-size: 24px;
+
+  color:
+    rgba(100,27,67,0.25);
+}
+
+
+.category-cta > div::after {
+  content: "✦";
+
+  position: absolute;
+
+  right: 35px;
+
+  bottom: 25px;
+
+  font-size: 24px;
+
+  color:
+    rgba(100,27,67,0.25);
+}
+
+
+/* =========================================================
+   CTA TITLE
+   ========================================================= */
+
+.category-cta h2 {
+  margin:
+    10px
+    0
+    18px;
+
+  font-family:
+    "Cormorant Garamond",
+    serif;
+
+  font-size:
+    clamp(45px, 5vw, 70px);
+
+  line-height: 0.95;
+
+  color: #42132f;
+}
+
+
+.category-cta h2 em {
+  font-style: italic;
+
+  color: #b44c70;
+}
+
+
+/* =========================================================
+   CTA TEXT
+   ========================================================= */
+
+.category-cta p:not(.eyebrow) {
+  max-width: 600px;
+
+  margin:
+    0
+    auto
+    28px;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  color: #765f6d;
+}
+
+
+/* =========================================================
+   TABLET
+   901px → 1200px
+   ========================================================= */
+
+/*
+   TABLET = 2 PRODUCTS PER ROW
+*/
+
+@media (max-width: 1100px) {
+
+  .product-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 28px;
+  }
+
+
+  .product-image {
+    height: 340px;
+  }
+
+
+  .product-info {
+    padding:
+      25px
+      25px
+      28px;
+  }
+
+
+  .product-info h2 {
+    font-size: 38px;
+  }
+
+
+  .product-info p {
+    font-size: 15px;
+  }
+
+
+  .product-button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL LAPTOP / TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .category-hero {
+    padding-top: 60px;
+
+    padding-bottom: 50px;
+  }
+
+
+  .category-hero h1 {
+    font-size:
+      clamp(52px, 9vw, 82px);
+  }
+
+
+  .category-intro {
+    font-size: 17px;
+  }
+
+
+  .product-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+  }
+
+
+  .product-image {
+    height: 300px;
+  }
+
+
+  .product-info {
+    padding:
+      23px
+      22px
+      25px;
+  }
+
+
+  .product-info h2 {
+    font-size: 35px;
+  }
+
+
+  .product-info p {
+    font-size: 14.5px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+/*
+   You specifically requested:
+
+   SMALL SCREEN = 2 PRODUCTS PER ROW
+*/
+
+@media (max-width: 650px) {
+
+  .category-hero {
+    padding-top: 45px;
+
+    padding-bottom: 40px;
+  }
+
+
+  .back-link {
+    font-size: 14px;
+  }
+
+
+  .category-hero h1 {
+    font-size:
+      clamp(40px, 11vw, 60px);
+
+    line-height: 0.95;
+  }
+
+
+  .category-intro {
+    margin-top: 18px;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+  }
+
+
+  /* ===============================================
+     TWO PRODUCTS PER ROW ON SMALL SCREEN
+     =============================================== */
+
+  .product-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+  }
+
+
+  .product-section {
+    padding-bottom: 60px;
+  }
+
+
+  /* ===============================================
+     SMALL IMAGE
+     =============================================== */
+
+  .product-image {
+    height: 190px;
+  }
+
+
+  /* ===============================================
+     SMALL PRODUCT INFO
+     =============================================== */
+
+  .product-info {
+    padding:
+      18px
+      14px
+      18px;
+  }
+
+
+  .product-number {
+    font-size: 10px;
+
+    margin-bottom: 7px;
+  }
+
+
+  .product-info h2 {
+    font-size: 26px;
+
+    line-height: 0.98;
+
+    margin-bottom: 8px;
+  }
+
+
+  .product-info p {
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    margin-bottom: 17px;
+  }
+
+
+  /* ===============================================
+     SMALL BUTTON
+     =============================================== */
+
+  .product-button {
+    min-height: 43px;
+
+    padding:
+      8px
+      10px
+      8px
+      13px;
+
+    font-size: 12px;
+  }
+
+
+  .product-button span {
+    width: 23px;
+
+    height: 23px;
+
+    font-size: 14px;
+  }
+
+
+  /* ===============================================
+     CTA
+     =============================================== */
+
+  .category-cta {
+    margin-bottom: 60px;
+  }
+
+
+  .category-cta > div {
+    padding:
+      50px
+      20px;
+  }
+
+
+  .category-cta h2 {
+    font-size: 43px;
+  }
+
+
+  .category-cta p:not(.eyebrow) {
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+  .product-grid {
+    gap: 10px;
+  }
+
+
+  .product-image {
+    height: 165px;
+  }
+
+
+  .product-info {
+    padding:
+      15px
+      11px
+      16px;
+  }
+
+
+  .product-info h2 {
+    font-size: 23px;
+  }
+
+
+  .product-info p {
+    font-size: 11px;
+  }
+
+
+  .product-button {
+    font-size: 11px;
+
+    min-height: 40px;
+  }
+
+}
